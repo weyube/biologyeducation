@@ -1,0 +1,13 @@
+[build]
+  publish = "."
+
+# Keep old links to the original file name working
+[[redirects]]
+  from = "/media interaktif digital sistem indera fixx"
+  to = "/"
+  status = 301
+
+[[redirects]]
+  from = "/Media Interaktif Digital Sistem Indera FIXX.html"
+  to = "/"
+  status = 301
