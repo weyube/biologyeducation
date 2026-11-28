@@ -1,0 +1,7 @@
+# Static site: a single self-contained HTML page (Tailwind, fonts and icons load
+# from CDNs; images are inlined), so there is no framework or dependency install.
+# The repository has no index.html and the page's filename contains spaces, so the
+# build copies it to dist/index.html to serve it at the site root.
+[build]
+  command = "mkdir -p dist && cp 'Media Interaktif Digital Sistem Indera FIXX.html' dist/index.html"
+  publish = "dist"
